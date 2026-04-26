@@ -1,0 +1,128 @@
+@import "tailwindcss";
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../*/.blade.php';
+@source '../*/.js';
+
+@theme {
+    --font-sans:
+        "Instrument Sans", ui-sans-serif, system-ui, sans-serif,
+        "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol",
+        "Noto Color Emoji";
+}
+
+/* css */
+body {
+    font-family: "Quicksand", sans-serif;
+    background-color: #fdf4f5;
+}
+
+.glass-nav {
+    background: rgba(255, 255, 255, 0.6);
+    backdrop-filter: blur(12px);
+}
+
+.sidebar-item:hover {
+    background-color: #d1e9f6;
+    color: #5b99c2;
+}
+
+.post-card {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.action-btn {
+    transition: all 0.2s;
+}
+
+.action-btn:hover {
+    transform: scale(1.1);
+}
+
+::-webkit-scrollbar {
+    width: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: #fdf4f5;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #f6d6d6;
+    border-radius: 10px;
+}
+
+.tabs-header {
+    display: flex;
+    gap: 10px;
+    border-bottom: 2px solid #e0e0e0;
+    margin-bottom: 20px;
+}
+
+.tab-btn {
+    padding: 10px 20px;
+    border: none;
+    background: none;
+    cursor: pointer;
+    font-weight: 600;
+    color: #666;
+    transition: all 0.3s ease;
+    border-bottom: 3px solid transparent;
+}
+
+.tab-btn:hover {
+    color: #3498db;
+}
+
+.tab-btn.active {
+    color: #3498db;
+    border-bottom: 3px solid #3498db;
+}
+
+.tab-content {
+    display: none;
+    animation: fadeIn 0.4s ease;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(5px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+    .tab-btn {
+        color: #9CA3AF; /* gray-400 */
+        border-bottom: 2px solid transparent;
+        transition: all 0.2s ease-in-out;
+    }
+
+    .tab-btn:hover {
+        color: #4B5563; /* gray-600 */
+        border-bottom-color: #D1D5DB; /* gray-300 */
+    }
+
+    .tab-btn.active[data-tab="si"] {
+        color: #EC4899; /* pink-500 */
+        border-bottom-color: #EC4899; /* pink-500 */
+    }
+
+    .tab-btn.active[data-tab="ti"] {
+        color: #D97706; /* yellow-600 (agar teks lebih mudah dibaca) */
+        border-bottom-color: #F59E0B; /* yellow-500 */
+    }
+
+    .tab-btn.active[data-tab="if"] {
+        color: #EF4444; /* red-500 */
+        border-bottom-color: #EF4444; /* red-500 */
+    }
