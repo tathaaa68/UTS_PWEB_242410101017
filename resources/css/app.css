@@ -12,7 +12,6 @@
         "Noto Color Emoji";
 }
 
-/* css */
 body {
     font-family: "Quicksand", sans-serif;
     background-color: #fdf4f5;
@@ -118,11 +117,11 @@ body {
     }
 
     .tab-btn.active[data-tab="ti"] {
-        color: #D97706; /* yellow-600 (agar teks lebih mudah dibaca) */
-        border-bottom-color: #F59E0B; /* yellow-500 */
+        color: #D97706; 
+        border-bottom-color: #F59E0B; 
     }
 
     .tab-btn.active[data-tab="if"] {
-        color: #EF4444; /* red-500 */
-        border-bottom-color: #EF4444; /* red-500 */
+        color: #EF4444; 
+        border-bottom-color: #EF4444; 
     }
